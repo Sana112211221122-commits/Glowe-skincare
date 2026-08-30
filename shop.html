@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Glowé</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<!-- TOP ANNOUNCEMENT BAR -->
+<div class="top-bar">
+    FREE SHIPPING ON ORDERS OVER $50 ✦ DISCOVER YOUR GLOW
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg glow-navbar">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand glow-logo" href="index.html">
+            Glow<span>é</span>
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#gloweNavbar"
+                aria-controls="gloweNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION -->
+        <div class="collapse navbar-collapse" id="gloweNavbar">
+
+            <!-- LINKS -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" data-page="home">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html" data-page="shop">
+                        Shop
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="story.html" data-page="story">
+                        Our Story
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="routine.html" data-page="routine">
+                        Routine
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html" data-page="contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- RIGHT ICONS -->
+            <div class="navbar-icons">
+
+                <!-- SEARCH -->
+                <button class="icon-btn" id="searchBtn" aria-label="Search">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <!-- ACCOUNT -->
+                <button class="icon-btn" id="accountBtn" aria-label="Account">
+                    <i class="bi bi-person"></i>
+                </button>
+
+                <!-- CART -->
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-count" id="bagCount">0</span>
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- SEARCH BOX -->
+<div class="search-box" id="searchBox">
+    <div class="container">
+        <div class="search-wrapper">
+            <input type="text" id="searchInput"
+                   placeholder="Search products...">
+
+            <button id="closeSearch">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="shop-hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span>THE GLOWÉ COLLECTION</span>
+
+            <h1>
+                Beauty that feels
+                <em>like you.</em>
+            </h1>
+
+            <p>
+                Thoughtfully created skincare essentials
+                for your everyday ritual.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SHOP ================= -->
+
+<section class="shop-area">
+
+    <div class="container">
+
+
+        <!-- SECTION TITLE -->
+
+        <div class="section-heading">
+
+            <div>
+
+                <span>SHOP ALL</span>
+
+                <h2>
+                    Your daily
+                    <em>ritual.</em>
+                </h2>
+
+            </div>
+
+            <p>
+                08 beautiful essentials
+            </p>
+
+        </div>
+
+
+        <!-- FILTER -->
+
+        <div class="filter-row">
+
+            <div class="filters">
+
+                <button class="filter active" data-category="all">
+                    All
+                </button>
+
+                <button class="filter" data-category="cleanser">
+                    Cleansers
+                </button>
+
+                <button class="filter" data-category="serum">
+                    Serums
+                </button>
+
+                <button class="filter" data-category="cream">
+                    Moisturizers
+                </button>
+
+                <button class="filter" data-category="body">
+                    Body Care
+                </button>
+
+            </div>
+
+
+            <select id="sortSelect">
+
+                <option value="featured">
+                    Sort: Featured
+                </option>
+
+                <option value="low">
+                    Price: Low to High
+                </option>
+
+                <option value="high">
+                    Price: High to Low
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS -->
+
+        <div class="row g-4" id="productGrid">
+
+
+            <!-- 01 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="serum"
+                data-price="34"
+                data-name="Dew Drops">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <span class="badge">
+                            BESTSELLER
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="skincare.avif"
+                            alt="Dew Drops Serum">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>FACE SERUM</span>
+
+                        <h3>Dew Drops</h3>
+
+                        <div>
+
+                            <strong>$34</strong>
+
+                            <small>30 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 02 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="cream"
+                data-price="29"
+                data-name="Cloud Veil">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <span class="badge new">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="Cloud Veil.avif"
+                            alt="Cloud Veil Moisturizer">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>MOISTURIZER</span>
+
+                        <h3>Cloud Veil</h3>
+
+                        <div>
+
+                            <strong>$29</strong>
+
+                            <small>50 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 03 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="cleanser"
+                data-price="22"
+                data-name="Silk Cleanse">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="index-banner.avif"
+                            alt="Silk Cleanse">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>GENTLE CLEANSER</span>
+
+                        <h3>Silk Cleanse</h3>
+
+                        <div>
+
+                            <strong>$22</strong>
+
+                            <small>150 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 04 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="body"
+                data-price="26"
+                data-name="Rose Milk">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <span class="badge">
+                            GLOW PICK
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="rose milk.avif"
+                            alt="Rose Milk Body Cream">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>BODY CARE</span>
+
+                        <h3>Rose Milk</h3>
+
+                        <div>
+
+                            <strong>$26</strong>
+
+                            <small>200 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 05 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="serum"
+                data-price="39"
+                data-name="Golden Hour">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <span class="badge">
+                            PREMIUM
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="Golden Hour.avif"
+                            alt="Golden Hour Serum">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>GLOW SERUM</span>
+
+                        <h3>Golden Hour</h3>
+
+                        <div>
+
+                            <strong>$39</strong>
+
+                            <small>30 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 06 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="cream"
+                data-price="31"
+                data-name="Petal Cream">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="Fresh Dew.avif"
+                            alt="Petal Cream">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>FACE CREAM</span>
+
+                        <h3>Petal Cream</h3>
+
+                        <div>
+
+                            <strong>$31</strong>
+
+                            <small>50 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 07 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="cleanser"
+                data-price="20"
+                data-name="Pure Foam">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <span class="badge new">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="Pure Foam.avif"
+                            alt="Pure Foam Cleanser">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>FOAM CLEANSER</span>
+
+                        <h3>Pure Foam</h3>
+
+                        <div>
+
+                            <strong>$20</strong>
+
+                            <small>120 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 08 -->
+
+            <div
+                class="col-12 col-sm-6 col-lg-3 product"
+                data-category="body"
+                data-price="28"
+                data-name="Soft Bloom">
+
+                <div class="product-card">
+
+                    <div class="product-photo">
+
+                        <button class="wishlist">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                        <img
+                            src="Soft Bloom.avif"
+                            alt="Soft Bloom Body Lotion">
+
+                        <button class="add-button">
+                            ADD TO BAG
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span>BODY LOTION</span>
+
+                        <h3>Soft Bloom</h3>
+
+                        <div>
+
+                            <strong>$28</strong>
+
+                            <small>200 ml</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- EMPTY -->
+
+        <div id="emptyMessage">
+
+            <i class="bi bi-flower1"></i>
+
+            <h3>
+                Nothing found
+            </h3>
+
+            <p>
+                Try another category or search.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BEAUTY MESSAGE ================= -->
+
+<section class="beauty-message">
+
+    <div class="container">
+
+        <div class="message-box">
+
+            <span>
+                A LITTLE REMINDER
+            </span>
+
+            <h2>
+                Your skin deserves
+                <em>gentle things.</em>
+            </h2>
+
+            <p>
+                Simple formulas. Thoughtful ingredients.
+                A little moment just for you.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="#" class="navbar-brand">
+                    Glow<span>é</span>
+                </a>
+
+                <p>
+                    Your skin's happy place.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#home">Home</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#story">Our Story</a>
+                </div>
+
+                <div>
+                    <h4>Help</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div>
+                    <h4>Follow</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Facebook</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>© 2026 Glowé. All rights reserved.</span>
+
+            <span>
+                Made with care ✦
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- CART MESSAGE -->
+
+<div class="cart-message" id="cartMessage">
+
+    <i class="bi bi-check-circle-fill"></i>
+
+    Added to your bag
+
+</div>
+
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- JavaScript -->
+
+<script src="shop.js"></script>
+
+</body>
+</html>

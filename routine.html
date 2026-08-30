@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowé | Skincare Routine</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+
+    <!-- Routine CSS -->
+    <link rel="stylesheet" href="routine.css">
+</head>
+<body>
+    <!-- TOP ANNOUNCEMENT BAR -->
+<div class="top-bar">
+    FREE SHIPPING ON ORDERS OVER $50 ✦ DISCOVER YOUR GLOW
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg glow-navbar">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand glow-logo" href="index.html">
+            Glow<span>é</span>
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#gloweNavbar"
+                aria-controls="gloweNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION -->
+        <div class="collapse navbar-collapse" id="gloweNavbar">
+
+            <!-- LINKS -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" data-page="home">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html" data-page="shop">
+                        Shop
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="story.html" data-page="story">
+                        Our Story
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="routine.html" data-page="routine">
+                        Routine
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html" data-page="contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- RIGHT ICONS -->
+            <div class="navbar-icons">
+
+                <!-- SEARCH -->
+                <button class="icon-btn" id="searchBtn" aria-label="Search">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <!-- ACCOUNT -->
+                <button class="icon-btn" id="accountBtn" aria-label="Account">
+                    <i class="bi bi-person"></i>
+                </button>
+
+                <!-- CART -->
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- SEARCH BOX -->
+<div class="search-box" id="searchBox">
+    <div class="container">
+        <div class="search-wrapper">
+            <input type="text" id="searchInput"
+                   placeholder="Search products...">
+
+            <button id="closeSearch">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+    </div>
+</div>
+<!--=====main======-->
+<main>
+
+    <!-- ================= ROUTINE HERO ================= -->
+
+    <section class="routine-hero">
+        <div class="container">
+            <div class="routine-hero-content">
+                <p class="small-title">YOUR SKINCARE JOURNEY</p>
+
+                <h1>
+                    Build Your Perfect
+                    <span>Routine</span>
+                </h1>
+
+                <p class="hero-text">
+                    Simple, thoughtful skincare made easy.
+                    Discover a routine designed to help your skin
+                    feel fresh, healthy and beautifully cared for.
+                </p>
+
+                <a href="#routine-guide" class="routine-btn">
+                    EXPLORE ROUTINE
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= INTRO ================= -->
+
+    <section class="routine-intro py-5" id="routine-guide">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="small-title">THE GLOWÉ METHOD</p>
+
+                <h2>
+                    A Simple Routine,
+                    <span>Better Skin</span>
+                </h2>
+
+                <p>
+                    Skincare doesn't have to be complicated.
+                    Follow these simple steps and create a routine
+                    that works beautifully for you.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ROUTINE STEPS ================= -->
+
+    <section class="routine-steps">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- STEP 01 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="routine-card">
+
+                        <div class="step-number">
+                            01
+                        </div>
+
+                        <div class="routine-icon">
+                            <i class="bi bi-droplet"></i>
+                        </div>
+
+                        <h3>Cleanse</h3>
+
+                        <p>
+                            Start with a gentle cleanser to remove
+                            dirt, oil and everyday impurities.
+                        </p>
+
+                        <button class="learn-btn"
+                                data-step="Cleanse">
+                            Learn More
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- STEP 02 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="routine-card">
+
+                        <div class="step-number">
+                            02
+                        </div>
+
+                        <div class="routine-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <h3>Treat</h3>
+
+                        <p>
+                            Add a targeted serum to give your skin
+                            the care it needs.
+                        </p>
+
+                        <button class="learn-btn"
+                                data-step="Treat">
+                            Learn More
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- STEP 03 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="routine-card">
+
+                        <div class="step-number">
+                            03
+                        </div>
+
+                        <div class="routine-icon">
+                            <i class="bi bi-moisture"></i>
+                        </div>
+
+                        <h3>Moisturize</h3>
+
+                        <p>
+                            Keep your skin comfortable and hydrated
+                            with a nourishing moisturizer.
+                        </p>
+
+                        <button class="learn-btn"
+                                data-step="Moisturize">
+                            Learn More
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- STEP 04 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="routine-card">
+
+                        <div class="step-number">
+                            04
+                        </div>
+
+                        <div class="routine-icon">
+                            <i class="bi bi-sun"></i>
+                        </div>
+
+                        <h3>Protect</h3>
+
+                        <p>
+                            Finish your morning routine with
+                            sun protection.
+                        </p>
+
+                        <button class="learn-btn"
+                                data-step="Protect">
+                            Learn More
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= MORNING / NIGHT ================= -->
+
+    <section class="routine-times py-5">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+                <p class="small-title">DAILY CARE</p>
+
+                <h2>
+                    Morning & <span>Night</span>
+                </h2>
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- MORNING -->
+                <div class="col-md-6">
+                    <div class="time-card morning-card">
+
+                        <div class="time-icon">
+                            <i class="bi bi-sunrise"></i>
+                        </div>
+
+                        <h3>Morning Routine</h3>
+
+                        <ul>
+                            <li>Gentle Cleanser</li>
+                            <li>Hydrating Serum</li>
+                            <li>Moisturizer</li>
+                            <li>Sun Protection</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+
+                <!-- NIGHT -->
+                <div class="col-md-6">
+                    <div class="time-card night-card">
+
+                        <div class="time-icon">
+                            <i class="bi bi-moon-stars"></i>
+                        </div>
+
+                        <h3>Night Routine</h3>
+
+                        <ul>
+                            <li>Gentle Cleanser</li>
+                            <li>Targeted Serum</li>
+                            <li>Moisturizer</li>
+                            <li>Overnight Care</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ROUTINE QUIZ ================= -->
+
+    <section class="routine-quiz">
+
+        <div class="container">
+
+            <div class="quiz-box text-center">
+
+                <p class="small-title">
+                    FIND YOUR ROUTINE
+                </p>
+
+                <h2>
+                    Not Sure Where
+                    <span>To Start?</span>
+                </h2>
+
+                <p>
+                    Answer a few simple questions and discover
+                    which skincare steps may suit your routine.
+                </p>
+
+                <button id="startQuiz" class="routine-btn">
+                    START QUIZ
+                </button>
+
+                <div id="quizMessage" class="quiz-message"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+</main>
+
+
+<!----------footer---------->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="#" class="navbar-brand">
+                    Glow<span>é</span>
+                </a>
+
+                <p>
+                    Your skin's happy place.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#home">Home</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#story">Our Story</a>
+                </div>
+
+                <div>
+                    <h4>Help</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div>
+                    <h4>Follow</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Facebook</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>© 2026 Glowé. All rights reserved.</span>
+
+            <span>
+                Made with care ✦
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Navbar JS -->
+    <script src="js/navbar.js"></script>
+
+    <!-- Routine JS -->
+    <script src="routine.js"></script>
+
+</body>
+</html>
